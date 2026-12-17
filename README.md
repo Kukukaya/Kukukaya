@@ -7,6 +7,12 @@ It's my pleasure to have you coming to my account profile 🥰
 Suankularb Wittayalai >> Osk 142 💗💙           
 Kasetsart U. >> Ku 84 💚🤍
 
+## Contact
+
+🌐 [vanakron-vespada.vercel.app](https://vanakron-vespada.vercel.app)  
+📧 [vanakron9451@gmail.com](mailto:vanakron9451@gmail.com)  
+💼 [LinkedIn](https://www.linkedin.com/in/vanakron-vespada)
+
 ## Stat
 
 <p align="center">
