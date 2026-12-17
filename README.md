@@ -10,7 +10,7 @@ Kasetsart U. >> Ku 84 💚🤍
 ## Contact
 
 🌐 [vanakron-vespada.vercel.app](https://vanakron-vespada.vercel.app)  
-📧 [vanakron9451@gmail.com](mailto:vanakron9451@gmail.com)  
+📧 [vanakron.vespada@gmail.com](mailto:vanakron.vespada@gmail.com)  
 💼 [LinkedIn](https://www.linkedin.com/in/vanakron-vespada)
 
 ## Stat
